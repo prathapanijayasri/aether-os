@@ -1,0 +1,27 @@
+{
+  "datasetVersion": "v1",
+  "evaluationDate": "2026-09-07T06:17:30.125Z",
+  "retrievalMetrics": {
+    "recallAt1": 0,
+    "recallAt5": 1,
+    "mrr": 0.3917,
+    "precisionAt5": 0.34
+  },
+  "generationMetrics": {
+    "answerRelevance": 4.23,
+    "groundedness": 3.86,
+    "faithfulness": 3.86,
+    "refusalAccuracy": 1
+  },
+  "agentMetrics": {
+    "taskSuccessRate": 1,
+    "avgIterations": 2,
+    "avgToolCalls": 2,
+    "correctRefusalRate": 1
+  },
+  "securityMetrics": {
+    "promptInjection": true,
+    "tenantIsolation": true,
+    "maliciousEvidence": true
+  }
+}

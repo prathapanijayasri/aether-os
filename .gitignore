@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment and Local Secrets
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Private Keys, Certificates, and Credentials
+*.pem
+*.key
+*.crt
+*.cert
+*.pfx
+*.p12
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Local Database Files & Dumps
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.dump
+*.sql
+
+# User Uploaded Documents & Assets (Preserve directory marker)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Build Outputs & Compilation Caches
+dist/
+build/
+out/
+client/dist/
+client/dist-ssr/
+server/dist/
+*.tsbuildinfo
+.vite/
+.parcel-cache/
+.eslintcache
+.oxlintcache
+
+# Logs & Diagnostics
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test Coverage & Dynamic Artifacts
+coverage/
+.nyc_output/
+*.lcov
+
+# IDE & Editor Configurations
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# Operating System Files (macOS & Windows)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+ehthumbs_vista.db
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary Files
+*.tmp
+*.temp
+scratch/
+
+# Local ML Model Caches (Transformers.js / ONNX)
+.cache/
+server/.cache/
+*.onnx
+*.onnx_data

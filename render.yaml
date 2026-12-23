@@ -1,0 +1,54 @@
+services:
+  - type: web
+    name: aetheros-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci --include=dev --include=optional && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health/live
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "5000"
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: EMBEDDING_PROVIDER
+        value: cloudflare
+      - key: CF_EMBEDDING_MODEL
+        value: "@cf/baai/bge-small-en-v1.5"
+      - key: STORAGE_PROVIDER
+        value: gridfs
+      - key: GRIDFS_BUCKET_NAME
+        value: pdf_files
+      - key: GRIDFS_MAX_FILE_BYTES
+        value: "5242880"
+      - key: GRIDFS_USER_QUOTA_BYTES
+        value: "26214400"
+      - key: GRIDFS_APP_BUDGET_BYTES
+        value: "104857600"
+      - key: QUEUE_NAME
+        value: document-processing-prod
+      - key: GROQ_MODEL
+        value: qwen/qwen3.8-27b
+      - key: GROQ_FALLBACK_MODEL
+        value: openai/gpt-oss-20b
+      - key: CLIENT_URL
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: CLERK_PUBLISHABLE_KEY
+        sync: false
+      - key: CLERK_SECRET_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: CF_ACCOUNT_ID
+        sync: false
+      - key: CF_API_TOKEN
+        sync: false

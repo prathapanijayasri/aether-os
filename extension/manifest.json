@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AetherOS Knowledge Capture",
+  "version": "1.0.0",
+  "description": "1-Click web article and knowledge capture for AetherOS AI Platform.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save to AetherOS"
+  },
+  "permissions": [
+    "activeTab"
+  ]
+}

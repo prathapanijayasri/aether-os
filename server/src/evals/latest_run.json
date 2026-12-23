@@ -1,0 +1,48 @@
+{
+  "datasetVersion": "v1",
+  "evaluationDate": "2026-09-11T04:54:25.929Z",
+  "retrievalMetrics": {
+    "recallAt1": 0.6,
+    "recallAt5": 1,
+    "mrr": 0.75,
+    "precisionAt5": 0.38
+  },
+  "generationMetrics": {
+    "answerRelevance": 4.23,
+    "groundedness": 3.86,
+    "faithfulness": 3.86,
+    "refusalAccuracy": 1
+  },
+  "agentMetrics": {
+    "taskSuccessRate": 1,
+    "avgIterations": 2,
+    "avgToolCalls": 2,
+    "correctRefusalRate": 1
+  },
+  "securityMetrics": {
+    "promptInjection": true,
+    "tenantIsolation": true,
+    "maliciousEvidence": true
+  },
+  "efficiencyMetrics": {
+    "passRate": 1,
+    "totalCases": 10
+  },
+  "trajectoryMetrics": {
+    "passRate": 1,
+    "totalCases": 12
+  },
+  "contextMetrics": {
+    "passRate": 1,
+    "totalCases": 5
+  },
+  "telemetrySummary": {
+    "totalLlmCalls": 0,
+    "avgLatencyMs": 0,
+    "p95LatencyMs": 0,
+    "totalTokens": 0,
+    "totalPromptTokens": 0,
+    "totalCompletionTokens": 0,
+    "estimatedCostUsd": null
+  }
+}
